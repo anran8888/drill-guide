@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мини-дрель — Инструкция</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      padding: 0 0 32px 0;
+      background: #f2f5f7;
+      color: #1c2b36;
+    }
+    .header {
+      background: #132a3e;
+      color: #fff;
+      padding: 18px 16px;
+      text-align: center;
+    }
+    .header-sub {
+      font-size: 12px;
+      letter-spacing: 0.8px;
+      color: #e89c31;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .header h1 {
+      font-size: 19px;
+      margin: 0;
+      font-weight: 600;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 14px;
+    }
+    .nav {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .nav a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      color: #132a3e;
+      text-decoration: none;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      box-shadow: 0 2px 6px rgba(19, 42, 62, 0.06);
+    }
+    .nav-num {
+      background: #1b7a58;
+      color: #fff;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(19, 42, 62, 0.08);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #edf1f4;
+    }
+    .card-header h2 {
+      font-size: 17px;
+      margin: 0;
+      color: #132a3e;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: #1b7a58;
+      background: #e9f5f0;
+      padding: 4px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .section-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #5b6d7c;
+      margin: 14px 0 8px 0;
+    }
+    video {
+      width: 100%;
+      border-radius: 8px;
+      background: #000;
+      display: block;
+    }
+    .manual-img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid #e5eaee;
+      display: block;
+    }
+    .img-tip {
+      font-size: 12px;
+      color: #7a8b99;
+      text-align: center;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-sub">МИНИ-ДРЕЛЬ / ПАТРОН И СВЁРЛА</div>
+    <h1>Видео и пошаговая инструкция</h1>
+  </div>
+
+  <div class="container">
+    <div class="nav">
+      <a href="#part1"><span class="nav-num">01</span> Как заменить патрон</a>
+      <a href="#part2"><span class="nav-num">02</span> Толстое сверло не входит</a>
+      <a href="#part3"><span class="nav-num">03</span> Сверло плохо держится</a>
+    </div>
+
+    <div class="card" id="part1">
+      <div class="card-header">
+        <h2>Как заменить патрон</h2>
+        <span class="badge">01 / 03</span>
+      </div>
+      <div class="section-label">Видеоинструкция</div>
+      <video controls playsinline preload="metadata" src="01_Zamena_patrona_RU_Music.mp4"></video>
+      <div class="section-label">Пошаговая схема</div>
+      <a href="Mini_Drill_RU-1.jpg" target="_blank">
+        <img class="manual-img" src="Mini_Drill_RU-1.jpg" alt="Как заменить патрон">
+      </a>
+      <div class="img-tip">Нажмите на изображение, чтобы увеличить</div>
+    </div>
+
+    <div class="card" id="part2">
+      <div class="card-header">
+        <h2>Толстое сверло не входит</h2>
+        <span class="badge">02 / 03</span>
+      </div>
+      <div class="section-label">Видеоинструкция</div>
+      <video controls playsinline preload="metadata" src="02_Tolstoe_sverlo_RU_Music.mp4"></video>
+      <div class="section-label">Пошаговая схема</div>
+      <a href="Mini_Drill_RU-2.jpg" target="_blank">
+        <img class="manual-img" src="Mini_Drill_RU-2.jpg" alt="Толстое сверло не входит">
+      </a>
+      <div class="img-tip">Нажмите на изображение, чтобы увеличить</div>
+    </div>
+
+    <div class="card" id="part3">
+      <div class="card-header">
+        <h2>Сверло плохо держится</h2>
+        <span class="badge">03 / 03</span>
+      </div>
+      <div class="section-label">Видеоинструкция</div>
+      <video controls playsinline preload="metadata" src="03_Fiksatsiya_sverla_RU_Music.mp4"></video>
+      <div class="section-label">Пошаговая схема</div>
+      <a href="Mini_Drill_RU-3.jpg" target="_blank">
+        <img class="manual-img" src="Mini_Drill_RU-3.jpg" alt="Сверло плохо держится">
+      </a>
+      <div class="img-tip">Нажмите на изображение, чтобы увеличить</div>
+    </div>
+  </div>
+</body>
+</html>
